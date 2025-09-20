@@ -1,0 +1,32 @@
+"""
+Requirements for AI Query Agent Service
+"""
+
+# Core Flask dependencies
+Flask==2.3.3
+flask-cors==4.0.0
+
+# AI and ML libraries
+openai==0.28.1
+scikit-learn==1.3.0
+numpy==1.24.3
+pandas==2.0.3
+
+# NLP and text processing
+nltk==3.8.1
+spacy==3.6.1
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+jsonschema==4.19.0
+
+# Development and testing
+pytest==7.4.0
+pytest-flask==1.2.0
+black==23.7.0
+flake8==6.0.0
+
+# Azure SDK (optional, for Azure OpenAI)
+azure-cognitiveservices-language-textanalytics==5.2.0
+azure-ai-textanalytics==5.3.0
